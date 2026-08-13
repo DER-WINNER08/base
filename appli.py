@@ -1,3 +1,6 @@
+
+user_id = str(input("veiller entrer votre nom s'il vous plait: "))
+print("Bienvenue M. ",user_id)
 print("\t \t bienvenue chez MEECH ")
 user_id = "niko"
 user_mdp = "1234"
@@ -32,4 +35,7 @@ elif sign == 2 :
             print("connexion imppossible verifier vos identifiants")
 
 
+print("je suis entrain de tester la fonctionalité tag")
+
 print("jai été ajouter par la branch du issue")
+
