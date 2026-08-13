@@ -30,3 +30,6 @@ elif sign == 2 :
             connect = True
         else :
             print("connexion imppossible verifier vos identifiants")
+
+
+print("jai été ajouter par la branch du issue")
